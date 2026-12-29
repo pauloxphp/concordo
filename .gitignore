@@ -1,0 +1,8 @@
+# programa compilado (publique em Releases)
+dist/
+*.exe
+*.zip
+
+# a sala: mensagens, arquivos, convite e chave do dono. Nunca publique.
+dados/
+*.log

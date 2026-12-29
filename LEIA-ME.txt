@@ -1,0 +1,104 @@
+﻿CONCORDO 3.0
+Criado por Paulo (pauloxphp)
+
+Sala de voz, tela, câmera e conversa para você e seus amigos, em janela própria.
+
+COMEÇAR (só você, uma vez)
+Extraia a pasta e abra Concordo.exe. Se aparecer "O Windows protegeu o computador", clique em
+Mais informações > Executar assim mesmo (o programa não tem assinatura digital paga).
+Depois escolha onde a sala vai ficar:
+
+A) NA NUVEM, DE GRAÇA (recomendado): no ar 24 horas, mesmo com o seu PC desligado.
+   1. Clique em "Criar na nuvem" e em "Abrir o site da Cloudflare". Crie a conta grátis e confirme o e-mail.
+   2. Clique em "Abrir a página da chave". As opções já vêm marcadas: vá até o fim, clique em
+      Continue to summary, depois em Create token e em Copy.
+   3. Volte ao programa e clique em "Já copiei a chave, criar a sala". O endereço novo pode levar alguns
+      minutos para funcionar; o programa avisa.
+   Essa chave dá acesso à sua conta: não mande para ninguém. O programa não a guarda. Só vai precisar de outra
+   para atualizar a sala, então pode apagar a chave no site da Cloudflare.
+
+B) NESTE PC: sem conta nenhuma, mas a sala só funciona com o programa aberto. Clique em "Usar este PC".
+
+JÁ USAVA A RESENHA?
+1. Feche a Resenha e a janela da sala.
+2. Extraia o Concordo na mesma pasta da Resenha, onde está a pasta "dados". Tudo continua: conversas, canais e
+   pessoas. Se o programa perguntar "Onde a sala vai ficar?", a pasta está errada: feche e não crie outra sala.
+3. Se a sala está na nuvem, clique em "Atualizar a sala" e siga os 3 passos uma vez.
+4. Mande o "Programa dos amigos" novo. O antigo continua entrando, mas o novo tem a transparência, trava menos
+   com jogo aberto e é mais seguro. Cada um fecha a janela da Resenha antes de abrir o Concordo.
+Quem já usava entra direto, com o mesmo nome, e só clica em "Criar senha".
+
+CHAMAR OS AMIGOS
+Clique em "Programa dos amigos" e mande para eles o arquivo "Concordo dos amigos.zip" que aparece. É uma vez só.
+
+CONTAS
+Na primeira vez, a pessoa cria a conta com nome e senha. Depois é só abrir: ela já entra, com o nome e as
+conversas dela. A senha só é pedida de novo em outro PC ou no celular, ou se ela clicar em "Sair da conta".
+- Ninguém usa o nome de quem tem conta. Cinco senhas erradas travam por 1 minuto, e o tempo vai dobrando.
+- A senha não é guardada em lugar nenhum: nem você, dono, consegue ver.
+- Esqueceu? O dono abre Pessoas, clica na chave ao lado do nome e manda a senha nova.
+- Quer mostrar a sala para alguém sem conta? "Entrar como convidado".
+
+Quem estiver no celular entra pelo navegador, com o "Copiar link".
+
+Se você criou o programa dos amigos com a sala neste PC e depois levou para a nuvem, crie e mande de novo.
+As conversas e os arquivos deste PC não vão junto para a nuvem.
+
+DO SEU JEITO (Ajustes)
+- Foto, nome e cor. A foto e o nome vão junto quando você entra em outro aparelho.
+- Tema: Automático, Claro, Escuro, Estilo GTA VI, Estilo Minecraft e Transparente. No Transparente dá para
+  escolher quanto a janela some; até 30% o texto fica bem legível.
+- "Deixar por cima do jogo" funciona com o jogo em janela ou em tela cheia sem borda.
+- Quem está há mais de 3 minutos sem falar aparece como "calado há X min". É só informação: ninguém é tirado.
+
+MOSTRAR A TELA
+- Entre num canal de voz e clique em Tela. Para jogar e transmitir no mesmo PC, use "Fluido" (720p, 60 quadros).
+  "Jogo e vídeo" manda 1080p a 60 e pede internet boa e PC com folga. "Leve" é 720p a 30.
+- No canto da tela aparecem o tamanho, os quadros por segundo e o que está segurando: a internet ou o PC. Quando
+  aperta, a tela perde tamanho em vez de travar.
+- Para ir com som, escolha "Tela inteira" ou uma guia do navegador e marque a opção de áudio.
+- Quem quiser ver clica em Assistir. A tela só é enviada para quem está assistindo.
+- Cada pessoa assistindo usa a sua internet: conte 8 Mbps de envio por pessoa em "Jogo e vídeo", 5 no
+  "Fluido" e 2,5 no "Leve". Com 3 assistindo em 1080p60, são uns 24 Mbps de upload.
+
+A janela da sala usa o Edge que já vem no Windows (ou o Chrome), separado do seu navegador. No celular dá para
+falar, conversar e assistir, mas não mostrar a tela.
+
+SE CAIR
+Se a ligação com a sala cair, a voz e a tela continuam, porque vão direto de um PC para o outro, e a sala volta
+sozinha. Ninguém cai por ficar calado, e não há limite de tempo de chamada.
+Se algo cair ou travar mesmo assim: Ajustes > Salvar registro. O arquivo tem a hora e o motivo de cada queda,
+sem conversa e sem senha. O registro do dono tem também o lado da sala.
+
+PROBLEMAS
+- "Sem conexão com alguém": a internet de um dos dois não deixa a ligação direta (comum em 4G e em rede de
+  empresa). Tente outra rede. Para resolver de vez, é preciso um servidor TURN (veja README.md).
+- Microfone bloqueado: clique no ícone ao lado do título da janela (ou no cadeado, no navegador) e permita.
+- "Microfone sem som": ele está aberto no programa, mas não chega nada. Quase sempre é o mudo do fone ou o
+  microfone errado em Ajustes.
+- Barulho de fundo: Ajustes > Tirar barulho de fundo. "Máximo" corta até teclado.
+- Eco ao mostrar a tela com som: use fone de ouvido e o navegador atualizado.
+- Não fica "No ar": confira a internet. Os detalhes ficam em dados\concordo.log e dados\tunel.log.
+- O antivírus reclamou do programa: ele é novo e não tem assinatura digital. O código está na pasta
+  codigo-para-o-git, para quem quiser conferir ou compilar.
+- Não baixou o cloudflared: baixe em https://github.com/cloudflare/cloudflared/releases o arquivo
+  cloudflared-windows-amd64.exe, mude o nome para cloudflared.exe e coloque ao lado do Concordo.exe.
+
+SEGURANÇA
+- Quem tem o programa dos amigos ou o link entra e vê as mensagens e os arquivos. Mande só para o grupo.
+- Para tirar alguém, abra Pessoas e clique no X: a conta é apagada, o aparelho fica barrado e o link muda. Se a
+  pessoa insistir, clique no nome do grupo e em "Trocar a chave do grupo". O programa dos amigos que você já
+  mandou deixa de servir: crie e mande o novo. Na nuvem, quem já tem conta continua entrando.
+- Voz, câmera e tela vão criptografadas direto de um PC para o outro. Por ser direto, um participante da voz
+  consegue descobrir o IP do outro: chame só quem você conhece.
+- Na nuvem, mensagens e arquivos ficam na sua conta da Cloudflare. Neste PC, na pasta "dados". Não mande essa
+  pasta para ninguém: ela tem a chave de dono da sala.
+- Com a sala neste PC, o programa dos amigos acha o endereço por um recado no ntfy.sh, serviço público e
+  gratuito. O recado vai criptografado; o serviço vê só que alguém deixou um recado. Na nuvem isso não é usado.
+- O Concordo não abre portas no roteador.
+
+LIMITES
+- Vai bem com até umas 8 pessoas na mesma voz, porque cada PC fala com todos os outros.
+- Arquivos: na nuvem, até 25 MB cada e 800 MB no total; neste PC, até 50 MB cada e 5 GB no total.
+- O plano grátis da Cloudflare tem limite diário, folgado para um grupo de amigos. Se um dia passar, a sala
+  para e volta às 21h (horário de Brasília).
